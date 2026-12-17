@@ -2,4 +2,5 @@
 
 include <features/key_bump.scad>
 include <features/clearance_check.scad>
+include <features/nixos_logo.scad>
 include <features/legends.scad>

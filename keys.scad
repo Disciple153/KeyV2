@@ -120,7 +120,7 @@ module key_legend(key_legends, key_rows, key_fonts, key_size) {
 TAB q w e r t -_ =+ y u i o p \|
 ⇪ a s d f g [{ ]} h j k l ;: '"
 CTRL z x c v b HOME END n m ,< .> /? ⏎
-⊞ ALT ⎵ ⇪ ⇪ ⎵ FN INS
+NIXOS ALT ⎵ ⇪ ⇪ ⎵ FN INS
 
 
 */
@@ -130,7 +130,7 @@ key_legends = [
   "TAB",  "q",  "w",  "e",  "r",  "t", "- _",       "= +", "y", "u", "i", "o", "p", "\ |",
   "⇪",    "a",  "s",  "d",  "f",  "g", "[ {",       "] }", "h", "j", "k", "l", ";:", "' \"",
   "CTRL", "z",  "x",  "c",  "v",  "b", "HOME",     "END", "n", "m", ", <", ". >", "/ ?", "⏎",
-                        "⊞", "ALT", " ", "⇪",      "⇪", " ", "FN", "INS",
+                        NIXOS_LOGO, "ALT", " ", "⇪",      "⇪", " ", "FN", "INS",
 ];
 
 key_rows = [
@@ -157,7 +157,7 @@ key_size = [
   3,5,5,5,5,5,4,    4,5,5,5,5,5,4,
   5,5,5,5,5,5,4,    4,5,5,5,5,4,4,
   3,5,5,5,5,5,3,    3,5,5,4,4,4,5,
-        5,3,5,5,    5,5,3,3,
+        6.5,3,5,5,    5,5,3,3,   // NIXOS_LOGO size = logo height in mm (see src/features/nixos_logo.scad)
 ];
 
 // Validate array lengths
